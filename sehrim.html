@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Şehrim - Amasya</title>
+
+<link rel="stylesheet" href="style.css">
+
+<style>
+
+.apple-title{
+    font-size:48px;
+    font-weight:800;
+    text-align:center;
+    margin-top:25px;
+    color:white;
+}
+
+.intro-text{
+    text-align:center;
+    margin-top:10px;
+    opacity:0.9;
+    line-height:1.6;
+}
+
+.info-list{
+    display:flex;
+    flex-direction:column;
+    gap:10px;
+    margin-top:15px;
+}
+
+.info-item{
+    background: rgba(255,255,255,0.1);
+    padding:12px;
+    border-radius:10px;
+}
+
+.grid-2{
+    display:grid;
+    grid-template-columns: repeat(2,1fr);
+    gap:20px;
+    margin-top:20px;
+}
+
+.place-card{
+    background: rgba(255,255,255,0.1);
+    padding:15px;
+    border-radius:12px;
+    text-align:center;
+}
+
+.place-card img{
+    width:100%;
+    height:200px;
+    object-fit:cover;
+    border-radius:10px;
+    margin-bottom:10px;
+}
+
+.place-card p{
+    font-size:14px;
+    line-height:1.5;
+    opacity:0.9;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+    <div class="apple-title">
+        🍎 AMASYA 🍎
+    </div>
+
+    <p class="intro-text">
+        Şehzadeler Şehri • Tarih ve Doğanın Buluştuğu Yer
+    </p>
+</header>
+
+<nav>
+    <a href="index.html">Ana Sayfa</a>
+    <a href="sehrim.html">Şehrim</a>
+    <a href="ilgi.html">İlgi Alanlarım</a>
+    <a href="iletisim.html">İletişim</a>
+</nav>
+
+<div class="container">
+
+<!-- 🔥 AMASYA HAKKINDA (EKSİK OLAN KISIM GERİ GELDİ) -->
+<h2>📍 Amasya Hakkında</h2>
+
+<p>
+Amasya, Karadeniz Bölgesi’nde yer alan tarihi, doğal ve kültürel açıdan Türkiye’nin en özel şehirlerinden biridir.
+Yeşilırmak Nehri’nin iki yakasına kurulmuş bu şehir, doğal güzelliği ve Osmanlı’dan kalan tarihi dokusuyla ünlüdür.
+</p>
+
+<p>
+Şehir, “Şehzadeler Şehri” olarak bilinir çünkü Osmanlı şehzadeleri burada eğitim görmüştür.
+Ayrıca Amasya elmasıyla meşhurdur ve tarihi evleri, dağlarla çevrili manzarasıyla dikkat çeker.
+</p>
+
+<!-- ŞEHİR BİLGİLERİ -->
+<h2>📊 Şehir Bilgileri</h2>
+
+<div class="info-list">
+
+<div class="info-item">
+<b>Nüfus:</b> Yaklaşık 340.000 kişilik küçük ve sakin bir şehirdir.
+</div>
+
+<div class="info-item">
+<b>Konum:</b> Karadeniz Bölgesi’nin iç kesiminde, Yeşilırmak vadisi üzerinde yer alır.
+</div>
+
+<div class="info-item">
+<b>Tarihçe:</b> Hititler, Pontus Krallığı, Roma, Bizans ve Osmanlı gibi birçok medeniyete ev sahipliği yapmıştır.
+</div>
+
+<div class="info-item">
+<b>Genel Özellik:</b> Doğal güzellikleri, tarihi evleri ve Amasya elması ile ünlüdür.
+</div>
+
+</div>
+
+<!-- GEZİLECEK YERLER -->
+<h2>🏛️ Gezilecek Yerler</h2>
+
+<div class="grid-2">
+
+<div class="place-card">
+<img src="images/amasya-kale.jpg">
+<h3>Amasya Kalesi</h3>
+<p>
+Şehri tepeden gören tarihi kale, stratejik konumu sayesinde geçmişte savunma amacıyla kullanılmıştır.
+Günümüzde ise Amasya’nın en güzel manzara noktalarından biridir.
+</p>
+</div>
+
+<div class="place-card">
+<img src="images/yesilirmak-evleri.jpg">
+<h3>Yeşilırmak Evleri</h3>
+<p>
+Yeşilırmak Nehri kıyısında yer alan bu evler Osmanlı mimarisinin en güzel örneklerindendir.
+Renkli görüntüsüyle şehrin simgelerinden biridir.
+</p>
+</div>
+
+<div class="place-card">
+<img src="images/kral-kaya.jpg">
+<h3>Kral Kaya Mezarları</h3>
+<p>
+Pontus Krallığı dönemine ait olan bu mezarlar kayalara oyulmuştur.
+Tarihi derinliği ve görkemli yapısıyla dikkat çeker.
+</p>
+</div>
+
+<div class="place-card">
+<img src="images/saat-kulesi.jpg">
+<h3>Amasya Saat Kulesi</h3>
+<p>
+Şehrin merkezinde bulunan bu kule, Amasya’nın sembolik yapılarından biridir.
+Gece ışıklandırmasıyla oldukça etkileyici görünür.
+</p>
+</div>
+
+</div>
+
+<!-- HARİTA -->
+<h2>🗺️ Harita</h2>
+<iframe src="https://www.google.com/maps?q=Amasya&output=embed"></iframe>
+
+<a class="btn" href="index.html">⬅ Ana Sayfaya Dön</a>
+
+</div>
+
+<footer>
+<p>© 2026 Emre Kelce</p>
+</footer>
+
+</body>
+</html>
